@@ -1,0 +1,14 @@
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\bin\Debug\net10.0\StudentDepartmentCourse.deps.json
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\bin\Debug\net10.0\StudentDepartmentCourse.runtimeconfig.json
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\bin\Debug\net10.0\StudentDepartmentCourse.dll
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\bin\Debug\net10.0\StudentDepartmentCourse.pdb
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.csproj.AssemblyReference.cache
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.GeneratedMSBuildEditorConfig.editorconfig
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.AssemblyInfoInputs.cache
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.AssemblyInfo.cs
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.csproj.CoreCompileInputs.cache
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.dll
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\refint\StudentDepartmentCourse.dll
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.pdb
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\StudentDepartmentCourse.genruntimeconfig.cache
+D:\dot-net\StudentDepartmentCourse\StudentDepartmentCourse\obj\Debug\net10.0\ref\StudentDepartmentCourse.dll
